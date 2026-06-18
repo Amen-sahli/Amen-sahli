@@ -1,5 +1,11 @@
 # 💫 About Me:
-Software engineering Student who like to architect and build systems
+I'm Amen Allah, a full-stack developer based in Tunisia, specializing in building modern web applications from end to end. With a strong foundation in JavaScript, Python, and Java, I work across the stack, designing RESTful APIs with Django REST Framework, building dynamic frontends with React, and managing relational databases with PostgreSQL.
+
+My most recent project is a full-stack personal finance tracker featuring a real-time dashboard, JWT-secured endpoints, and interactive data visualizations, developed using Agile/Scrum in a team environment. I'm comfortable with the full development lifecycle: from architecture and coding to testing, Git workflows, and deployment.
+
+I'm detail-oriented, fast to pick up new tools, and focused on writing maintainable code that solves real problems. Open to freelance projects in web development, API integration, or full-stack builds.
+
+
 
 
 ## 🌐 Socials:
