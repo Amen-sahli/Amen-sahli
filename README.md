@@ -8,8 +8,7 @@
 
 I'm Amen Allah, a full-stack developer based in Tunisia, specializing in building modern web applications from end to end. With a strong foundation in JavaScript, Python, and Java, I work across the stack, designing RESTful APIs with Django REST Framework, building dynamic frontends with React, and managing relational databases with PostgreSQL.  
 My most recent project is a full-stack personal finance tracker featuring a real-time dashboard, JWT-secured endpoints, and interactive data visualizations, developed using Agile/Scrum in a team environment. I'm comfortable with the full development lifecycle: from architecture and coding to testing, Git workflows, and deployment.  
-I'm detail-oriented, fast to pick up new tools, and focused on writing maintainable code that solves real problems. Open to freelance projects in web development, API integration, or full-stack builds.  
-🌐 Socials:
+I'm detail-oriented, fast to pick up new tools, and focused on writing maintainable code that solves real problems. Open to freelance projects in web development, API integration, or full-stack builds.
 
 ### 🛠️ Tech Stack
 
@@ -30,12 +29,14 @@ I'm detail-oriented, fast to pick up new tools, and focused on writing maintaina
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 </p>
 
 ### 🔗 Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/sahli-amen-allah/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:amensahli381@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ### 📊 GitHub Stats
@@ -51,6 +52,11 @@ I'm detail-oriented, fast to pick up new tools, and focused on writing maintaina
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amen-sahli&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
 
+### 💭 Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+</p>
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/Amen-sahli">Amen-sahli</a></i></p>
